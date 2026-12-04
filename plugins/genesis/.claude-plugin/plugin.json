@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "genesis",
   "displayName": "Genesis",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Set up Genesis data agents for you and connect Claude Code to them: adds the public Genesis setup MCP server and skills for setting up and working with Genesis.",
   "author": {
     "name": "Genesis Computing",
