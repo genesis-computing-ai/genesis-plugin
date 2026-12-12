@@ -1,6 +1,6 @@
 # Genesis plugins for Claude Code
 
-Work with [Genesis](https://genesiscomputing.com) data agents from Claude Code. This marketplace has two plugins: one sets Genesis up for you, the other connects Claude Code to a Genesis you already have.
+Work with [Genesis](https://genesiscomputing.com) data agents from Claude Code. This marketplace has two plugins: `genesis`, the hosted front door for everyone, and `genesis-data-agents`, only for a self-hosted Genesis server you already run.
 
 ## Install
 
@@ -14,20 +14,29 @@ Then install the plugin that fits:
 
 | You... | Install | What you get |
 |---|---|---|
-| don't have Genesis yet | `/plugin install genesis@genesis` | Claude walks you through signing up for a free Try Me instance (or installing Genesis Desktop, or Genesis in your Snowflake or Databricks account), then connects itself to it. See [plugins/genesis](plugins/genesis/README.md). |
-| already have a Genesis server | `/plugin install genesis-data-agents@genesis` | Claude Code asks for your Genesis server URL and connects to it with browser sign-in. Adds skills for handing work to Genesis agents, Prover and blueprints. See [plugins/genesis-data-agents](plugins/genesis-data-agents/README.md). |
+| use Genesis (most people) | `/plugin install genesis@genesis` | The hosted Genesis server at `https://mcp.genesiscomputing.io/mcp`. Sign in once; if you don't have a Genesis yet, one is set up for you in about a minute. Works on machines with no browser too. See [plugins/genesis](plugins/genesis/README.md). |
+| run your own self-hosted Genesis server | `/plugin install genesis-data-agents@genesis` | Claude Code asks for your Genesis server URL and connects to it with browser sign-in. Adds skills for handing work to Genesis agents, Prover and blueprints. See [plugins/genesis-data-agents](plugins/genesis-data-agents/README.md). |
 
 From your shell instead of a session:
 
 ```bash
 claude plugin marketplace add genesis-computing-ai/genesis-plugin
-claude plugin install genesis@genesis               # new to Genesis
-claude plugin install genesis-data-agents@genesis   # connect a Genesis you already have
+claude plugin install genesis@genesis               # hosted Genesis (most people)
+claude plugin install genesis-data-agents@genesis   # only for a self-hosted Genesis server
 ```
 
-### Use one or the other for the same Genesis
+### Which one
 
-The setup flow in `genesis` ends by adding your own Genesis (your Try Me instance, for example) as an MCP server named `genesis`. The `genesis-data-agents` plugin also provides an MCP server named `genesis`. Both point Claude Code at a Genesis server, so for the same Genesis instance use one or the other, not both. If you set up with `genesis` and later want the `genesis-data-agents` skills, remove the server setup added (`claude mcp remove genesis`) before installing `genesis-data-agents`.
+- **`genesis`** is the hosted front door for everyone. It connects to `https://mcp.genesiscomputing.io/mcp`, signs you in, and reaches your Genesis, including one it sets up for you. Use it unless you run your own Genesis server.
+- **`genesis-data-agents`** is only for a self-hosted Genesis server you already run, at your own URL (for example `https://genesis.yourcompany.com`).
+
+Install one of them, not both: each adds a Genesis server and a skill that answers the same requests.
+
+### Upgrading `genesis` from 0.2
+
+Before 0.3, the `genesis` plugin had a `genesis-setup` server and a setup flow that created a Try Me and added it as a second server named `genesis` with a token. 0.3 replaces both with the single hosted server. After `claude plugin update genesis@genesis`, remove the server the old setup added (`claude mcp remove genesis -s user`) and delete `~/.config/genesis/tryme.key` if it exists, or ask Claude to clean up old Genesis entries.
+
+The hosted server is also listed for other clients (Codex, Cursor, VS Code, Claude Desktop) at [genesis-computing-ai/genesis-mcp](https://github.com/genesis-computing-ai/genesis-mcp).
 
 ## Moved from genesis-claude-plugin
 

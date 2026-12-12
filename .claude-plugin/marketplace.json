@@ -1,6 +1,6 @@
 {
   "name": "genesis",
-  "description": "Genesis plugins for Claude Code: set up Genesis data agents, or connect to a Genesis you already have.",
+  "description": "Genesis plugins for Claude Code: the hosted Genesis front door for everyone, and a connector for a self-hosted Genesis you already run.",
   "owner": {
     "name": "Genesis Computing",
     "email": "support@genesiscomputing.ai",
@@ -10,12 +10,12 @@
     {
       "name": "genesis",
       "source": "./plugins/genesis",
-      "description": "New to Genesis? Set up Genesis (Try Me cloud, Desktop, Snowflake or Databricks) and connect Claude Code to it, then work with Genesis data agents such as Eve."
+      "description": "Genesis data agents in Claude Code: sign in once to the hosted Genesis server (a Genesis is set up for you if you have none) and ask your agents, run SQL, find tables and trace lineage."
     },
     {
       "name": "genesis-data-agents",
       "source": "./plugins/genesis-data-agents",
-      "description": "Already have Genesis? Connect Claude Code to your Genesis server: talk to Genesis data agents, search your context graph, run blueprints and missions, and prove migrations with Prover."
+      "description": "Only for a self-hosted Genesis server you already run: connect Claude Code to its URL, talk to Genesis data agents, search your context graph, run blueprints and missions, and prove migrations with Prover."
     }
   ]
 }

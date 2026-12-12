@@ -1,7 +1,7 @@
 {
   "name": "genesis-data-agents",
   "displayName": "Genesis Data Agents",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Connect Claude Code to your Genesis server: talk to Genesis data agents, search your context graph, run blueprints and missions, and prove migrations with Prover.",
   "author": {
     "name": "Genesis Computing",
@@ -11,7 +11,15 @@
   "homepage": "https://docs.genesiscomputing.com/docs/home",
   "repository": "https://github.com/genesis-computing-ai/genesis-plugin",
   "license": "Apache-2.0",
-  "keywords": ["data", "data-engineering", "agents", "migration", "snowflake", "databricks", "mcp"],
+  "keywords": [
+    "data",
+    "data-engineering",
+    "agents",
+    "migration",
+    "snowflake",
+    "databricks",
+    "mcp"
+  ],
   "icon": "./assets/genesis-logo.png",
   "documentationUrl": "https://docs.genesiscomputing.com/docs/home",
   "supportUrl": "mailto:support@genesiscomputing.ai",

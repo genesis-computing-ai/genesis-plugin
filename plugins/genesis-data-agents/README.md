@@ -22,7 +22,7 @@ claude plugin install genesis-data-agents@genesis
 
 When you enable the plugin, Claude Code asks for your **Genesis server URL** (for example `https://your-genesis-host`). You can change it later in `/config`.
 
-This plugin's MCP server is named `genesis`. The setup flow in the `genesis` plugin (from the same marketplace) also ends by adding your Genesis as an MCP server named `genesis`. For the same Genesis instance, use one or the other, not both.
+This plugin is only for a self-hosted Genesis server you already run. For the hosted Genesis (including one set up for you), install the `genesis` plugin from the same marketplace instead. Install one of them, not both.
 
 ## Sign in
 
