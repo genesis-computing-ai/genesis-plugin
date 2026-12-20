@@ -48,6 +48,18 @@ and sign in; a browser opens. If you cannot tell, call `sign_in`: the link works
 If the genesis tools are missing right after the plugin was installed, ask the person to run
 `/reload-plugins` (or restart Claude Code with `claude --continue`).
 
+## Hosted Genesis and Genesis Desktop
+
+The person may have both this hosted Genesis and Genesis Desktop (a local server, usually
+named `genesis-desktop`) connected. When both are there:
+
+- If the ask does not make clear which one they mean, ask once ("Your hosted Genesis or
+  Genesis Desktop?"), or use the hosted one and say so.
+- In every answer, say which one you used, for example "From your hosted Genesis: ..." or
+  "From Genesis Desktop: ...".
+
+Talk about "your hosted Genesis" and "Genesis Desktop", not servers or tool names.
+
 ## Old Genesis entries
 
 Earlier versions of this plugin had a `genesis-setup` server and added the person's Try Me as a

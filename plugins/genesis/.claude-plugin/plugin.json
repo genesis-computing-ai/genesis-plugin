@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "genesis",
   "displayName": "Genesis",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Genesis AI data agents in Claude Code: sign in once and ask your agents, run SQL, find tables and trace lineage on Snowflake, Databricks and more.",
   "author": {
     "name": "Genesis Computing",
